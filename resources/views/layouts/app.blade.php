@@ -9,6 +9,9 @@
     <!-- Favicon -->
     <link rel="icon" href="{{ asset('assets/iconsmea.png') }}" type="image/png">
 
+    <!-- CSRF Token for Chatbot API -->
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
 
@@ -1394,6 +1397,9 @@
     </script>
 
     @stack('scripts')
+    
+    <!-- Chatbot Widget -->
+    @include('chatbot')
 </body>
 
 </html>
